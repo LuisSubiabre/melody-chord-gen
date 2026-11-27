@@ -1,0 +1,11 @@
+{
+  "name": "melody-chord-gen",
+  "version": "1.0.0",
+  "description": "Melody and chord generator for Ableton Live 12 (Max for Live)",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "build": "python3 build_device.py",
+    "test": "node tests/test_melody.js && node tests/test_chords.js && node tests/test_chordgen.js && node tests/test_vary.js && node tests/test_live_gen.js"
+  }
+}
